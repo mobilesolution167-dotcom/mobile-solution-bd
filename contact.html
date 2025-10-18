@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Mobile Solution BD — Contact</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1 class="brand">Mobile Solution BD</h1>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="container contact-section">
+  <h2>Contact Us</h2>
+  <p><strong>bKash:</strong> 01781926352</p>
+  <p><strong>WhatsApp:</strong> <a href="https://wa.me/8801781926352" target="_blank">Chat on WhatsApp</a></p>
+  <p><strong>Facebook:</strong> <em>add your Facebook page link here</em></p>
+
+  <h3>Send Transaction ID</h3>
+  <p>After paying via bKash, send the transaction ID and your order details via WhatsApp or the contact form below.</p>
+
+  <form id="contactForm" class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Send Txn ID via WhatsApp: +8801781926352');">
+    <label>Name</label>
+    <input type="text" placeholder="Your name" required>
+    <label>Message / Txn ID</label>
+    <textarea placeholder="Message or transaction ID" required></textarea>
+    <button class="btn" type="submit">Send</button>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; Mobile Solution BD</p>
+    <p>Contact: 01781926352</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Mobile Solution BD — Shop</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1 class="brand">Mobile Solution BD</h1>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="container">
+  <h2 class="section-title">Shop</h2>
+  <div class="products-grid">
+    <div class="product-card">
+      <img src="images/demo1.svg" alt="4G IC">
+      <h3>4G IC</h3>
+      <p class="price">৳ 320</p>
+      <p class="desc">Quality 4G IC for most phones. 1 month warranty for functionality.</p>
+      <button class="btn order-btn" data-product="4G IC — ৳320">Order Now</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/demo2.svg" alt="Vivo Y20 Front Camera">
+      <h3>Vivo Y20 Front Camera</h3>
+      <p class="price">৳ 550</p>
+      <p class="desc">Front camera replacement for Vivo Y20. Original compatible part.</p>
+      <button class="btn order-btn" data-product="Vivo Y20 Front Camera — ৳550">Order Now</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Order Modal -->
+<div id="orderModal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <button class="modal-close" id="modalClose">&times;</button>
+    <h3 id="modalProduct">Order</h3>
+    <p>To place order, please send bKash payment to:</p>
+    <p class="bkash-number">01781926352</p>
+    <p>After payment, send the transaction ID via WhatsApp or contact form.</p>
+    <a class="btn" href="contact.html">Contact / Send Txn ID</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; Mobile Solution BD</p>
+    <p>Contact: 01781926352</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
